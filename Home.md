@@ -1,1 +1,1 @@
-Welcome to the combustion_toolbox wiki!
+Welcome to the Combustion Toolbox wiki!
