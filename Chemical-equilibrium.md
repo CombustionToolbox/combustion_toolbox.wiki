@@ -12,3 +12,13 @@ For a given initial mixture computes the final states considering a complete com
 * **Output**: [N0, species]
   * **N0** - vector with the number of moles of the species considered in the complete combustion process.
   * **species** - species considered in the complete combustion process. At the moment, species = {'CO2', 'CO', 'H2O', 'H2', 'O2'}.
+***
+### equilibrate(self, mix1, pP)
+For a given initial mixture and problem type ('TP', 'HP', 'SP', 'TV', 'EV' or 'SV') ....
+
+* **Input**: (self, mix1, pP)
+  * **self** - global struct with all the data of the program.
+  * **mix1** - **mix** - instance of struct mixture for the initial state.
+  * **pP** - equivalence ratio of the mixture
+* **Output**: [N0, species]
+  * **mix2** - **mix** - instance of struct mixture for the final state of the specified problem.
