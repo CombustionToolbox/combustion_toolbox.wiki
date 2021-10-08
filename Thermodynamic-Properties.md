@@ -1,7 +1,7 @@
 Functions to obtain thermodynamic properties from a given mixture:
 
 ***
-**adiabaticIndex(mix)**
+### **adiabaticIndex(mix)**
 
 Get the adiabatic index [-].
 * **Input:**   **mix** - instance of struct mixture. 
