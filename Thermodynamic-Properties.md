@@ -1,4 +1,4 @@
-Functions to obtain thermodynamic properties from a given mixture
+Functions to obtain thermodynamic properties from a given mixture:
 
 ***
 **cp_mass(mix)**
