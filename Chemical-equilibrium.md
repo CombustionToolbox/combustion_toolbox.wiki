@@ -3,7 +3,7 @@ Chemical equilibrium routines
 
 ***
 ### complete_combustion(self, mix, phi)
-For a given initial mixture computes the final states considering a complete combustion process (without dissociation).
+For a given initial mixture computes the number of moles considering a complete combustion process (without dissociation).
 
 * **Input**: (self, mix, phi)
   * **self** - global struct with all the data of the program.
