@@ -7,7 +7,7 @@ For a given initial mixture computes the number of moles considering a complete 
 
 * **Input**: (self, mix, phi)
   * **self** - global struct with all the data of the program.
-  * **mix** - **mix** - instance of struct mixture.
+  * **mix** - instance of struct mixture.
   * **phi** - equivalence ratio of the mixture
 * **Output**: [N0, species]
   * **N0** - vector with the number of moles of the species considered in the complete combustion process.
