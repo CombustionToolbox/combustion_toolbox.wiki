@@ -14,7 +14,7 @@ For a given initial mixture computes the number of moles considering a complete 
   * **species** - species considered in the complete combustion process. At the moment, species = {'CO2', 'CO', 'H2O', 'H2', 'O2'}.
 ***
 ### equilibrate(self, mix1, pP)
-For a given initial mixture and problem type ('TP', 'HP', 'SP', 'TV', 'EV' or 'SV') ....
+For a given initial mixture and problem type ('TP', 'HP', 'SP', 'TV', 'EV' or 'SV') computes the final state.
 
 * **Input**: (self, mix1, pP)
   * **self** - global struct with all the data of the program.
