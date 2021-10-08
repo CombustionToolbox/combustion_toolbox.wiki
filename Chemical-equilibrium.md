@@ -21,4 +21,4 @@ For a given initial mixture and problem type ('TP', 'HP', 'SP', 'TV', 'EV' or 'S
   * **mix1** - instance of struct mixture for the initial state.
   * **pP** - equivalence ratio of the mixture
 * **Output**: [N0, species]
-  * **mix2** - instance of struct mixture for the final state of the specified problem.
+  * **mix2** - instance of struct mixture for the final state of the specified chemical transformation.
