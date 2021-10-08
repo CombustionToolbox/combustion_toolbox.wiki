@@ -61,3 +61,51 @@ Get the mole specific entropy [kJ/kmol-K].
 * **Input:**   **mix** - instance of struct mixture. 
 * **Output:**  mole specific entropy of the mixture [kJ/kmol-K].
 ***
+**equivalenceRatio(mix)**
+
+Get the equivalence ratio of the initial mixture [-].
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**  equivalence ratio of the initial mixture [-].
+***
+**intEnergy_mass(mix)**
+
+Get the mass specific internal energy [kJ/kg].
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**  mass specific internal energy of the mixture [kJ/kg].
+***
+**intEnergy_mole(mix)**
+
+Get the mole specific internal energy [kJ/kmol].
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**  mole specific internal energy of the mixture [kJ/kmol].
+***
+**massFractions(mix)**
+
+Get the mass fractions of all the species in the mixture [-].
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**  vector with the mass fractions of all the species in the mixture [kJ/kmol].
+***
+**meanMolecularWeight(mix)**
+
+Get the mean molecular weight [kg/kmol].
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**   mean molecular weight of the mixture [kg/kmol].
+***
+**pressure(mix)**
+
+Get the pressure [bar].
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**   pressure of the mixture [bar].
+***
+**temperature(mix)**
+
+Get the temperature [K].
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**   temperature of the mixture [K].
+***
+**velocity_relative(mix)**
+
+Get the velocity of the gases relative to the shock front [m/s]. Only for shocks and detonations problems.
+* **Input:**   **mix** - instance of struct mixture. 
+* **Output:**   velocity of the gases relative to the shock front [m/s].
+***
