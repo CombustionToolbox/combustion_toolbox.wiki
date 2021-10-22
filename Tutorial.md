@@ -104,6 +104,7 @@ TOTAL  		 1.0000e+00
 ## Several cases
 CT allows also the computation for a range of values of different properties. For example, in case we want to compute the same problem but for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
 ```matlab
+self = App()
 self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325);
 self.PD.S_Fuel     = {'CH4'};
 self.PD.S_Oxidizer = {'O2'};
@@ -111,14 +112,18 @@ self.PD.S_Inert    = {'N2'};
 self = set_prop(self, 'phi', 0.5:0.01:5);
 self.PD.proportion_inerts_O2 = 79/21;
 ```
-The last two lines of code set the equivalence ratio and the proportion of the inert species and the oxidizer, respectively.
-
-# Postprocessed results (plots)
-There are some predefined plots depending of the problem selected. Just calling the routine
+The last two lines of code set the equivalence ratio and the proportion of the inert species and the oxidizer, respectively. Now, specified the additional input and solve the problem as before. Type:
+```matlab
+>> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000);
+>> self = SolveProblem(self, 'TP');
+```
+The results are contained in self.PS and will also be printed in the command window.
+# Postprocessed results (predefined plots for several cases)
+There are some predefined plots depending of the problem selected and if you have computed several cases. Just calling the routine
 ```matlab
 postResults(self);
 ```
-will reproduce Figure 1 which represents the variation of the molar fraction with the equivalence ratio for  the previous conditions. 
+will reproduce Figure 1 which represents the variation of the molar fraction with the equivalence ratio for lean to rich CH4-ideal_air mixtures at 3000 [K] and 1.01325 [bar]. 
 # Shocks and Detonations
 
 # Thermodynamic Properties
