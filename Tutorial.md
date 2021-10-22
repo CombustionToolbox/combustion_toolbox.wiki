@@ -24,18 +24,32 @@ self =
            DB: [1×1 struct]
 ```
 # Setting the state
-```matlab
->> self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325, 'phi', 1);
->> self.PD.S_Fuel     = {'CH4'};
->> self.PD.S_Oxidizer = {'O2'};
->> self.PD.S_Inert    = {'N2'};
->> self.PD.proportion_inerts_O2 = 79/21;
->> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000); 
+Indicate temperature and pressure of the initial mixture
+ ```matlab
+>> self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325);
 ```
+Indicate species and nº moles of each species in the initial mixture (e.g., stochiometric CH4-ideal_air mixture)
+```matlab
+>> self.PD.S_Fuel     = {'CH4'};
+>> self.PD.N_Fuel     = 1;
+>> self.PD.S_Oxidizer = {'O2'};
+>> self.PD.N_Oxidizer = 2;
+>> self.PD.S_Inert    = {'N2'};
+>> self.PD.N_Inert    = 7.52;
+```
+
 # Chemical Equilibrium
+Depending of the problem that you want to solve, you may need to set additional inputs. For example, to compute the equilibrium composition at a defined temperature and pressure (TP) we have to set these values as
+```matlab
+>> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000);
+```
+and to solve the problem aforementioned
 ```matlab
 >> self = SolveProblem(self, 'TP');
 ```
+By default, this routine print the results through the command window (set self.Misc.FLAG_RESULTS to false if you do not want it) which gives
+
+
 # Shocks and Detonations
 
 # Thermodynamic Properties
