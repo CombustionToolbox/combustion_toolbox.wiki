@@ -42,8 +42,6 @@ For example, for a stochiometric CH4-ideal_air mixture:
 ## Several cases
 CT allows also the computation for a range of values of different properties. For example, in case we want to compute the same problem but for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
 ```matlab
-self = App()
-self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325);
 self.PD.S_Fuel     = {'CH4'};
 self.PD.S_Oxidizer = {'O2'};
 self.PD.S_Inert    = {'N2'};
