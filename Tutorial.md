@@ -57,8 +57,6 @@ CT allows also the computation for a range of values of different properties. Fo
 >> self = set_prop(self, 'phi', 0.5:0.01:5);
 >> self.PD.proportion_inerts_O2 = 79/21;
 ```
-The last two lines of code set the equivalence ratio and the proportion of the inert species over the oxidizer, respectively. 
-
 # Chemical Equilibrium
 
 Depending of the problem that you want to solve, you may need to set additional inputs. For example, to compute the equilibrium composition at a defined temperature and pressure (TP) we have to set these values as
