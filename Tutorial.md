@@ -131,7 +131,7 @@ will reproduce **Figure 1** which represents the variation of the molar fraction
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Tutorial_1.svg" width="1000">
 </p>
 
-**Figure 1:** *Example TP: variation of molar fraction for lean to rich CH4-ideal_air mixtures at standard conditions, a set of 24 species considered and a total of 451 case studies.*
+**Figure 1:** *Example TP: variation of molar fraction for lean to rich CH4-ideal_air mixtures at 3000 [K] and 1.01325 [bar], a set of 24 species considered and a total of 451 case studies.*
 
 # Shocks and Detonations
 
