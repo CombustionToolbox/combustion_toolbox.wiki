@@ -39,7 +39,7 @@ For example, for a stochiometric CH4-ideal_air mixture:
 >> self.PD.S_Inert    = {'N2'};
 >> self.PD.N_Inert    = 7.52;
 ```
-This is the same as specified a value of unity to the equivalence ratio.
+This is the same as specified a value of unity to the equivalence ratio:
 ```matlab
 >> self.PD.S_Fuel     = {'CH4'};
 >> self.PD.S_Oxidizer = {'O2'};
@@ -49,7 +49,7 @@ This is the same as specified a value of unity to the equivalence ratio.
 ```
 The last two lines of code set the equivalence ratio and the proportion of the inert species over the oxidizer, respectively. The number of moles are computed considering that the number of moles of fuel is one.
 ## Several cases
-CT allows also the computation for a range of values of different properties. For example, in case we want to compute the same problem but for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
+CT allows also the computation for a range of values of different properties. For example, in case we want to compute for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
 ```matlab
 >> self.PD.S_Fuel     = {'CH4'};
 >> self.PD.S_Oxidizer = {'O2'};
