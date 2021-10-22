@@ -1,5 +1,5 @@
 # Getting Started 
-Start MATLAB and open the folder with all the files of Combustion Toolbox. To indicate the path to MATLAB run this command in the command window: 
+Start MATLAB and set the folder where you ahve downloaded Combustion Toolbox. To include files in PATH run this command in the command window: 
 ```matlab
 >> addpath(genpath(pwd))
 ```
