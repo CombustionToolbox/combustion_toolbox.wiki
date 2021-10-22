@@ -100,6 +100,12 @@ TOTAL  		 1.0000e+00
 -----------------------------------------------------------
 ***********************************************************
 ```
+# Postprocessed results (plots)
+There are some predefined plots depending of the problem selected. Just calling the routine
+```matlab
+postResults(self);
+```
+will give the variation of the molar fraction vs equivalence ratio
 # Shocks and Detonations
 
 # Thermodynamic Properties
