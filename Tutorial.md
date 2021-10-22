@@ -1,7 +1,9 @@
 # Getting Started 
-If you do not have download Combustion Toolbox see Installation section.
-
-First, using Combustion Toolbox, you have to initialize the tool (load databases, set default variables, ...). Start MATLAB and run this command in the command window:
+Start MATLAB and open the folder with all the files of Combustion Toolbox. To indicate the path to MATLAB run this command in the command window: 
+```matlab
+>> addpath(genpath(pwd))
+```
+First, using Combustion Toolbox, you have to initialize the tool (load databases, set default variables, ...). To do that at the prompt type:
 ```matlab
 >> self = App()
 ```
