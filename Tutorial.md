@@ -3,7 +3,23 @@ If you do not have download Combustion Toolbox see Installation section.
 
 First, using Combustion Toolbox, you have to initialize the tool (load databases, set default variables, ...). Start MATLAB and run this command in the command window:
 ```matlab
->> self = App();
+>> self = App()
+```
+If path was correctly declared, you should see something like this:
+```matlab
+self = 
+
+  struct with fields:
+
+            E: [1×1 struct]
+            S: [1×1 struct]
+            C: [1×1 struct]
+         Misc: [1×1 struct]
+           PD: [1×1 struct]
+           PS: [1×1 struct]
+           TN: [1×1 struct]
+    DB_master: [1×1 struct]
+           DB: [1×1 struct]
 ```
 # Setting the state
 ```matlab
