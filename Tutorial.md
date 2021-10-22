@@ -138,4 +138,4 @@ will reproduce **Figure 1** which represents the variation of the molar fraction
 # Thermodynamic Properties
 
 # Congratulations!
-Congratulations you have finished the Combustion Toolbox Matlab tutorial! You should now be ready to begin using Cantera on your own.
+Congratulations you have finished the Combustion Toolbox Matlab tutorial! You should now be ready to begin using Combustion Toolbox on your own.
