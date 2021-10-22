@@ -39,14 +39,23 @@ For example, for a stochiometric CH4-ideal_air mixture:
 >> self.PD.S_Inert    = {'N2'};
 >> self.PD.N_Inert    = 7.52;
 ```
+This is the same as specified a value of unity to the equivalence ratio.
+```matlab
+>> self.PD.S_Fuel     = {'CH4'};
+>> self.PD.S_Oxidizer = {'O2'};
+>> self.PD.S_Inert    = {'N2'};
+>> self = set_prop(self, 'phi', 1);
+>> self.PD.proportion_inerts_O2 = 79/21;
+```
+The last two lines of code set the equivalence ratio and the proportion of the inert species over the oxidizer, respectively. The number of moles are computed considering that the number of moles of fuel is one.
 ## Several cases
 CT allows also the computation for a range of values of different properties. For example, in case we want to compute the same problem but for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
 ```matlab
-self.PD.S_Fuel     = {'CH4'};
-self.PD.S_Oxidizer = {'O2'};
-self.PD.S_Inert    = {'N2'};
-self = set_prop(self, 'phi', 0.5:0.01:5);
-self.PD.proportion_inerts_O2 = 79/21;
+>> self.PD.S_Fuel     = {'CH4'};
+>> self.PD.S_Oxidizer = {'O2'};
+>> self.PD.S_Inert    = {'N2'};
+>> self = set_prop(self, 'phi', 0.5:0.01:5);
+>> self.PD.proportion_inerts_O2 = 79/21;
 ```
 The last two lines of code set the equivalence ratio and the proportion of the inert species over the oxidizer, respectively. 
 
@@ -116,7 +125,7 @@ TOTAL  		 1.0000e+00
 # Postprocessed results (predefined plots for several cases)
 There are some predefined plots depending of the problem selected and if you have computed several cases. Just calling the routine
 ```matlab
-postResults(self);
+>> postResults(self);
 ```
 will reproduce Figure 1 which represents the variation of the molar fraction with the equivalence ratio for lean to rich CH4-ideal_air mixtures at 3000 [K] and 1.01325 [bar]. 
 # Shocks and Detonations
