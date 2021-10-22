@@ -47,7 +47,7 @@ and to solve the problem aforementioned
 ```matlab
 >> self = SolveProblem(self, 'TP');
 ```
-By default, this routine print the results through the command window (set self.Misc.FLAG_RESULTS to false if you do not want it) which gives
+By default, this routine print the results through the command window (default: self.Misc.FLAG_RESULTS=true) which gives
 
 
 # Shocks and Detonations
