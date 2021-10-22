@@ -7,7 +7,7 @@ First, using Combustion Toolbox, you have to initialize the tool (load databases
 ```matlab
 >> self = App()
 ```
-If files contained (folders and subfolders) are correctly declared, you should see something like this:
+If files contained in Combustion Toolbox are correctly declared, you should see something like this:
 ```matlab
 self = 
 
