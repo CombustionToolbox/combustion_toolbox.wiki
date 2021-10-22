@@ -39,6 +39,7 @@ Indicate species and nº moles of each species in the initial mixture (e.g., sto
 ```
 
 # Chemical Equilibrium
+## Individual case
 Depending of the problem that you want to solve, you may need to set additional inputs. For example, to compute the equilibrium composition at a defined temperature and pressure (TP) we have to set these values as
 ```matlab
 >> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000);
@@ -100,12 +101,24 @@ TOTAL  		 1.0000e+00
 -----------------------------------------------------------
 ***********************************************************
 ```
+## Several cases
+CT allows also the computation for a range of values of different properties. For example, in case we want to compute the same problem but for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
+```matlab
+self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325);
+self.PD.S_Fuel     = {'CH4'};
+self.PD.S_Oxidizer = {'O2'};
+self.PD.S_Inert    = {'N2'};
+self = set_prop(self, 'phi', 0.5:0.01:5);
+self.PD.proportion_inerts_O2 = 79/21;
+```
+The last two lines of code set the equivalence ratio and the proportion of the inert species and the oxidizer, respectively.
+
 # Postprocessed results (plots)
 There are some predefined plots depending of the problem selected. Just calling the routine
 ```matlab
 postResults(self);
 ```
-will give the variation of the molar fraction vs equivalence ratio
+will reproduce Figure 1 which represents the variation of the molar fraction with the equivalence ratio for  the previous conditions. 
 # Shocks and Detonations
 
 # Thermodynamic Properties
