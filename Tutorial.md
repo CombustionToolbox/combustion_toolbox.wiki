@@ -28,7 +28,9 @@ Indicate temperature and pressure of the initial mixture
  ```matlab
 >> self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325);
 ```
-Indicate species and nº moles of each species in the initial mixture (e.g., stochiometric CH4-ideal_air mixture)
+Indicate species and nº moles of each species in the initial mixture
+## Individual case
+For example, for a stochiometric CH4-ideal_air mixture:
 ```matlab
 >> self.PD.S_Fuel     = {'CH4'};
 >> self.PD.N_Fuel     = 1;
@@ -37,9 +39,21 @@ Indicate species and nº moles of each species in the initial mixture (e.g., sto
 >> self.PD.S_Inert    = {'N2'};
 >> self.PD.N_Inert    = 7.52;
 ```
+## Several cases
+CT allows also the computation for a range of values of different properties. For example, in case we want to compute the same problem but for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
+```matlab
+self = App()
+self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325);
+self.PD.S_Fuel     = {'CH4'};
+self.PD.S_Oxidizer = {'O2'};
+self.PD.S_Inert    = {'N2'};
+self = set_prop(self, 'phi', 0.5:0.01:5);
+self.PD.proportion_inerts_O2 = 79/21;
+```
+The last two lines of code set the equivalence ratio and the proportion of the inert species and the oxidizer, respectively. 
 
 # Chemical Equilibrium
-## Individual case
+
 Depending of the problem that you want to solve, you may need to set additional inputs. For example, to compute the equilibrium composition at a defined temperature and pressure (TP) we have to set these values as
 ```matlab
 >> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000);
@@ -48,7 +62,7 @@ and to solve the problem aforementioned
 ```matlab
 >> self = SolveProblem(self, 'TP');
 ```
-By default, this routine print the results through the command window (default: self.Misc.FLAG_RESULTS=true) which gives
+The results are contained in self.PS. By default, this routine print the results through the command window (default: self.Misc.FLAG_RESULTS=true) which gives
 ```
 ***********************************************************
 -----------------------------------------------------------
@@ -101,23 +115,6 @@ TOTAL  		 1.0000e+00
 -----------------------------------------------------------
 ***********************************************************
 ```
-## Several cases
-CT allows also the computation for a range of values of different properties. For example, in case we want to compute the same problem but for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
-```matlab
-self = App()
-self = set_prop(self, 'TR', 300, 'pR', 1 * 1.01325);
-self.PD.S_Fuel     = {'CH4'};
-self.PD.S_Oxidizer = {'O2'};
-self.PD.S_Inert    = {'N2'};
-self = set_prop(self, 'phi', 0.5:0.01:5);
-self.PD.proportion_inerts_O2 = 79/21;
-```
-The last two lines of code set the equivalence ratio and the proportion of the inert species and the oxidizer, respectively. Now, specified the additional input and solve the problem as before. Type:
-```matlab
->> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000);
->> self = SolveProblem(self, 'TP');
-```
-The results are contained in self.PS and will also be printed in the command window.
 # Postprocessed results (predefined plots for several cases)
 There are some predefined plots depending of the problem selected and if you have computed several cases. Just calling the routine
 ```matlab
