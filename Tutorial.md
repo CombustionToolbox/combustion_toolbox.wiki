@@ -133,8 +133,6 @@ will reproduce **Figure 1** which represents the variation of the molar fraction
 
 **Figure 1:** *Example TP: variation of molar fraction for lean to rich CH4-ideal_air mixtures at 3000 [K] and 1.01325 [bar], a set of 24 species considered and a total of 451 case studies.*
 
-# Shocks and Detonations
-
 # Thermodynamic Properties
 
 # Congratulations!
