@@ -48,7 +48,7 @@ self.PD.S_Inert    = {'N2'};
 self = set_prop(self, 'phi', 0.5:0.01:5);
 self.PD.proportion_inerts_O2 = 79/21;
 ```
-The last two lines of code set the equivalence ratio and the proportion of the inert species and the oxidizer, respectively. 
+The last two lines of code set the equivalence ratio and the proportion of the inert species over the oxidizer, respectively. 
 
 # Chemical Equilibrium
 
