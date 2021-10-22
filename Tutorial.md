@@ -1,6 +1,9 @@
 # Getting Started 
+If you do not have download Combustion Toolbox see Installation section.
+
+First, using Combustion Toolbox, you have to initialize the tool (load databases, set default variables, ...). Start MATLAB and run this command in the command window:
 ```matlab
->> self = App('Soot formation');
+>> self = App();
 ```
 # Setting the state
 ```matlab
