@@ -56,11 +56,11 @@ Depending of the problem that you want to solve, you may need to set additional 
 ```matlab
 >> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000);
 ```
-and to solve the problem aforementioned
+and to solve the aforementioned problem, run
 ```matlab
 >> self = SolveProblem(self, 'TP');
 ```
-The results are contained in self.PS. By default, this routine print the results through the command window (default: self.Misc.FLAG_RESULTS=true) which gives
+The results are contained in self.PS. By default, this routine print the results through the command window (default: self.Misc.FLAG_RESULTS=true) which gives for the stoichiometric case (phi=1):
 ```
 ***********************************************************
 -----------------------------------------------------------
