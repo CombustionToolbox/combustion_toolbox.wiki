@@ -5,7 +5,7 @@ First, using Combustion Toolbox, you have to initialize the tool (load databases
 ```matlab
 >> self = App()
 ```
-If path was correctly declared, you should see something like this:
+If the path (folder and subfolder) was correctly declared, you should see something like this:
 ```matlab
 self = 
 
