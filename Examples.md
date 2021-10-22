@@ -1,4 +1,4 @@
-Tutorial scripts
+Example scripts
 
 
 ***
