@@ -1,5 +1,5 @@
 <p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/GUI/Icons/fluids_uc3m_icon.svg" width="800">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/GUI/Icons/fluids_uc3m_icon.svg" width="600">
 </p>
 
 ***
