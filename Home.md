@@ -26,7 +26,8 @@ Here you will hopefully find all the information you need to understand how to s
   - equilibrium or frozen composition
   - incident or reflected shocks
   - Chapman-Jouguet detonations and overdriven detonations
-  - Hugoniout curves, variation temperature with incident velocity
-   
+  - Hugoniout curves, variation temperature with incident velocity  
 * All the routines and computations are encapsulated in a more comprehensive and `user-friendly GUI`, which will be released in late October 2021.
 * The code `is in it’s transition to Python`.
+* Save the results in a spreadsheet (requires Excel)
+* Display predefined figures (e.g., molar fraction vs equilence ratio)
