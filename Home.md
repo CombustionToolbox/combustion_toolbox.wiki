@@ -7,14 +7,14 @@ Here you will hopefully find all the information you need to understand how to s
 * The code computes the equilibrium composition by minimization of the Gibbs–Helmholtz free energy by using Lagrange multipliers and allows `gaseous and condensed species`.
 * The code also computes equilibrium properties of `ideal plasmas`, i.e., no coulombic interactions are considered.
 * It employs `NASA’s 9-coefficient polynomial` fits to evaluate the thermodynamic properties.
-* `Chemical equilibrium problems`:
+* `Chemical equilibrium problems:`
   - TP: Equilibrium composition at defined temperature and pressure
   - HP: Adiabatic temperature and composition at constant pressure
   - SP: Isentropic compression/expansion to a specified pressure
   - TV: Equilibrium composition at defined temperature and constant volume
   - EV: Adiabatic temperature and composition at constant volume
   - SV: Isentropic compression/expansion to a specified volume
-* `Shock calculations`:
+* `Shock calculations:`
   - pre-shock and post shock states
   - equilibrium or frozen composition
   - incident or reflected shocks
