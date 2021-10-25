@@ -1,3 +1,3 @@
 Welcome to the Combustion Toolbox wiki!
 
-:building_construction: Under construction
+Here you will hopefully find all the information you need to understand how to start using Combustion Toolbox and how is running in the background. Despite documentation under construction, feel free to raise an issue by requesting additional documentation if you want more details on how something works or on a feature.
