@@ -39,7 +39,7 @@ For example, for a stochiometric CH4-ideal_air mixture:
 >> self.PD.S_Inert    = {'N2'};
 >> self.PD.N_Inert    = 7.52;
 ```
-This is the same as specified a value of unity to the equivalence ratio:
+This is the same as specifying a unit value for the equivalence ratio:
 ```matlab
 >> self.PD.S_Fuel     = {'CH4'};
 >> self.PD.S_Oxidizer = {'O2'};
