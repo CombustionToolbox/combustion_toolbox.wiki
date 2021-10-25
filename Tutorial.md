@@ -121,7 +121,7 @@ TOTAL  		 1.0000e+00
 ***********************************************************
 ```
 # Postprocessed results (predefined plots for several cases)
-There are some predefined plots depending of the problem selected and if you have computed several cases. Just calling the routine
+There are some predefined charts based on the selected problem, in case you have calculated multiple cases. Just calling the routine
 ```matlab
 >> postResults(self);
 ```
