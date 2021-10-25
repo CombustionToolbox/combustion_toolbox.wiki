@@ -49,7 +49,7 @@ This is the same as specifying a unit value for the equivalence ratio:
 ```
 The last two lines of code establish the equivalence relation and the proportion of the inert species over the oxidazer, respectively. The number of moles is calculated considering that the number of moles of fuel is one.
 ## Several cases
-CT allows also the computation for a range of values of different properties. For example, in case we want to compute for a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
+CT also allows the computation of a range of values of different properties. For example, in case we want to compute a range of values of the equivalence ratio, e.g., phi = 0.5:0.01:5, do this:
 ```matlab
 >> self.PD.S_Fuel     = {'CH4'};
 >> self.PD.S_Oxidizer = {'O2'};
