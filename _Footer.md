@@ -1,0 +1,1 @@
+<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.html/"><img alt="GPLv3 License" style="border-width:0" src="https://www.gnu.org/graphics/gplv3-127x51.png" /></a><br />This work is licensed under a <a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.html/">GPLv3 License</a>.
