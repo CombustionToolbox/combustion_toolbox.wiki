@@ -59,7 +59,7 @@ CT also allows the computation of a range of values of different properties. For
 ```
 # Chemical Equilibrium
 
-Depending of the problem that you want to solve, you may need to set additional inputs. For example, to compute the equilibrium composition at a defined temperature and pressure (TP) we have to set these values as
+Depending on the problem you want to solve, you may need to configure additional inputs. For example, to compute the equilibrium composition at a defined temperature and pressure (TP) we have to set these values as
 ```matlab
 >> self = set_prop(self, 'pP', self.PD.pR.value, 'TP', 3000);
 ```
