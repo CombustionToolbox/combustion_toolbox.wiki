@@ -5,7 +5,7 @@ Start MATLAB and browse for folder where you have downloaded Combustion Toolbox.
 ```
 First, using Combustion Toolbox, you have to initialize the tool (load databases, set default variables, ...). To do that at the prompt type:
 ```matlab
->> self = App()
+>> self = App
 ```
 If files contained in Combustion Toolbox are correctly declared, you should see something like this:
 ```matlab
