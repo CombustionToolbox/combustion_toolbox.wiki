@@ -22,11 +22,12 @@ Here you will hopefully find all the information you need to understand how to s
   - EV: Adiabatic temperature and composition at constant volume
   - SV: Isentropic compression/expansion to a specified volume
 * `Shock calculations:`
-  - pre-shock and post shock states
-  - equilibrium or frozen composition
-  - incident or reflected shocks
+  - Pre-shock and post shock states
+  - Equilibrium or frozen composition
+  - Incident or reflected shocks
   - Chapman-Jouguet detonations and overdriven detonations
-  - Hugoniout curves, variation temperature with incident velocity  
+  - Hugoniout curves
+  - Ideal jump conditions for a given adiabatic index and pre-shock Mach number
 * All the routines and computations are encapsulated in a more comprehensive and `user-friendly GUI`, which will be released in November 2021.
 * The code `is in it’s transition to Python`.
 * Save the results in a spreadsheet (requires Excel)
