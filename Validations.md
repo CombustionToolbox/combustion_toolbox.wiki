@@ -15,7 +15,7 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
   + C  = 2.6915348039e-04
   + N  = 6.7608297539e-05
   + O  = 4.8977881937e-04
-
+* List of species considered = {'C', 'CH4', 'CO2', 'CO', 'H2', 'H', 'H2O', 'He', 'N2', 'N', 'NH3', 'O'}
 * URL Results TEA: https://github.com/dzesmin/TEA/blob/master/doc/examples/quick_example/results/quick_example.tea
 
 <p align="left">
