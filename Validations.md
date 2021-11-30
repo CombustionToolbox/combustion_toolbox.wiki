@@ -16,7 +16,7 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
   + N  = 6.7608297539e-05
   + O  = 4.8977881937e-04
 
-URL Results TEA: https://github.com/dzesmin/TEA/blob/master/doc/examples/quick_example/results/quick_example.tea
+* URL Results TEA: https://github.com/dzesmin/TEA/blob/master/doc/examples/quick_example/results/quick_example.tea
 
 <p align="left">
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/TEA/Validation_TP_TEA/Validation_TP_TEA.svg" width="1200">
