@@ -26,7 +26,7 @@ Here you will hopefully find all the information you need to understand how to s
   - Equilibrium or frozen composition
   - Incident or reflected shocks
   - Chapman-Jouguet detonations and overdriven detonations
-  - Hugoniout curves
+  - Hugoniot curves
   - Ideal jump conditions for a given adiabatic index and pre-shock Mach number
 * All the routines and computations are encapsulated in a more comprehensive and `user-friendly GUI`, which will be released in November 2021.
 * The code `is in it’s transition to Python`.
