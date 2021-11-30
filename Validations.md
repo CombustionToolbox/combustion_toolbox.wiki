@@ -18,6 +18,11 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
 * List of species considered = {'C', 'CH4', 'CO2', 'CO', 'H2', 'H', 'H2O', 'He', 'N2', 'N', 'NH3', 'O'}
 * URL Results TEA: https://github.com/dzesmin/TEA/blob/master/doc/examples/quick_example/results/quick_example.tea
 
+To repeat the results, run:
+```matlab
+Validation_TP_TEA.m
+```
+
 <p align="left">
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/TEA/Validation_TP_TEA/Validation_TP_TEA.svg" width="1200">
 </p>
