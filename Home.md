@@ -1,5 +1,5 @@
 <p align="left">
-    <a rel="Acknowledgements" href="http://fluidosuc3m.es/"><img alt="UC3M" style="border-width:0" src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/GUI/Icons/fluids_uc3m_icon.svg" width="500"/></a>
+    <img alt="UC3M" style="border-width:0" src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/GUI/Icons/logo.svg" width="1500"/></a>
 </p>
 
 ***
