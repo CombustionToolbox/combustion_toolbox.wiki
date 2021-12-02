@@ -11,7 +11,7 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
 * Pressure    [bar] = 1;
 * Initial mixture [moles]:
 
-  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}\text{H}_4 + \frac{2}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_6\text{H}_6&space;&plus;&space;\frac{7.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_6\text{H}_6 + \frac{7.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
 * List of species considered = ListSpecies('Soot formation Extended')
 * URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/TP
 
