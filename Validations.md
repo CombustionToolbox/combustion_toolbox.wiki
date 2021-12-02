@@ -36,7 +36,7 @@ Validation_TP_CEA_1.m
 
   <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{7.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{7.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
 * List of species considered = ListSpecies('Soot formation Extended')
-* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/TP
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/HP
 
 To repeat the results, run:
 ```matlab
@@ -69,7 +69,7 @@ Validation_TP_TEA.m
 ```
 
 <p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/Validation_TP_TEA.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/Validation_TP_TEA_1_molar.svg" width="1000">
 </p>
 
 **Figure 1:** *Validation with TEA for a equilibrium composition at defined temperature and pressure. The computational time was of 5.35 seconds using a Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz for a set of 12 species considered and a total of 500 case studies.*
