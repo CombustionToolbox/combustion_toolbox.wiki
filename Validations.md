@@ -6,7 +6,7 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
 **_For the sake of simplicity, we only show a reduced set of species in the validation of the mole fractions._**
 To run all the validations contrasted with CEA at once at the prompt type:
 ```matlab
-run_validations_CEA
+>> run_validations_CEA
 ```
 ## Validation TP 1
 
