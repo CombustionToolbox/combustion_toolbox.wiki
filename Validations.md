@@ -7,8 +7,8 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
 * Problem type: Equilibrium composition at defined T and p
-* Temperature [K]   = 2500;
-* Pressure    [bar] = 1;
+* Temperature [K]   = 2500
+* Pressure    [bar] = 1
 * Initial mixture [moles]:
 
   <img src="https://latex.codecogs.com/svg.image?\text{C}_6\text{H}_6&space;&plus;&space;\frac{7.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_6\text{H}_6 + \frac{7.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
@@ -28,8 +28,8 @@ Validation_TP_CEA_1.m
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
 * Problem type: Equilibrium composition at defined T and p
-* Temperature [K]   = 2500;
-* Pressure    [bar] = 1;
+* Temperature [K]   = 2500
+* Pressure    [bar] = 1
 * Initial mixture [moles]:
 
   <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{7.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{7.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
@@ -48,8 +48,8 @@ Validation_HP_CEA_1.m
 ## Validation TEA 1
 
 * Problem type: TP
-* Temperature [K]   = linspace(500, 5000);
-* Pressure    [bar] = logspace(-5, 2);
+* Temperature [K]   = linspace(500, 5000)
+* Pressure    [bar] = logspace(-5, 2)
 * Initial mixture [moles]:
   + H  = 1.0000000000e+00
   + He = 8.5113803820e-02
