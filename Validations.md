@@ -113,6 +113,48 @@ Validation_HP_CEA_1.m
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_1_molar.svg" width="1000">
 </p>
 
+## Validation DET 3
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Equilibrium composition at defined T and p
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}\text{H}_4 + \frac{2}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/DET
+
+To repeat the results, run:
+```matlab
+Validation_DET_CEA_3.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_3_molar.svg" width="1000">
+</p>
+
+## Validation DET 4
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Equilibrium composition at defined T and p
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}\text{O}_2" title="\text{C}\text{H}_4 + \frac{2}{\phi}\text{O}_2" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/DET
+
+To repeat the results, run:
+```matlab
+Validation_DET_CEA_4.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_4_molar.svg" width="1000">
+</p>
+
 ## Validation TEA 1
 * Contrasted with: Thermochemical Equilibrium Abundances of chemical species software
 * Problem type: TP
