@@ -109,7 +109,7 @@ Validation_HP_CEA_1.m
 </p>
 
 ## Validation TEA 1
-
+* Contrasted with: Thermochemical Equilibrium Abundances of chemical species software
 * Problem type: TP
 * Temperature [K]   = linspace(500, 5000)
 * Pressure    [bar] = logspace(-5, 2)
