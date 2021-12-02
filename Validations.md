@@ -96,7 +96,7 @@ Validation_TP_CEA_4.m
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
 * Problem type: Equilibrium composition at defined T and p
-* Temperature [K]   = 2500
+* Temperature [K]   = 300
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
 
@@ -116,7 +116,7 @@ Validation_HP_CEA_1.m
 ## Validation DET 3
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
-* Problem type: Equilibrium composition at defined T and p
+* Problem type: Chapman-Jouget Detonation
 * Temperature [K]   = 300
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
@@ -137,7 +137,7 @@ Validation_DET_CEA_3.m
 ## Validation DET 4
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
-* Problem type: Equilibrium composition at defined T and p
+* Problem type: Chapman-Jouget Detonation
 * Temperature [K]   = 300
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
@@ -157,7 +157,7 @@ Validation_DET_CEA_4.m
 
 ## Validation TEA 1
 * Contrasted with: Thermochemical Equilibrium Abundances of chemical species software
-* Problem type: TP
+* Problem type: Equilibrium composition at defined T and p
 * Temperature [K]   = linspace(500, 5000)
 * Pressure    [bar] = logspace(-5, 2)
 * Initial mixture [moles]:
