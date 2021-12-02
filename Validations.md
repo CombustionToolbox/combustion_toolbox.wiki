@@ -58,7 +58,7 @@ Validation_TP_CEA_2.m
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
 
-  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}\text{H}_4 + \frac{2}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_3\text{OH}&space;&plus;&space;\frac{1.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}\text{H}_3\text{OH} + \frac{1.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
 * List of species considered = ListSpecies('Soot formation Extended')
 * URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/TP
 
@@ -79,7 +79,7 @@ Validation_TP_CEA_3.m
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
 
-  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}\text{O}_2" title="\text{C}\text{H}_4 + \frac{2}{\phi}\text{O}_2" />
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_3\text{OH}&space;&plus;&space;\frac{1.5}{\phi}\text{O}_2" title="\text{C}\text{H}_3\text{OH} + \frac{1.5}{\phi}\text{O}_2" />
 * List of species considered = ListSpecies('Soot formation Extended')
 * URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/TP
 
@@ -95,12 +95,12 @@ Validation_TP_CEA_4.m
 ## Validation HP 1
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
-* Problem type: Equilibrium composition at defined T and p
+* Problem type: Adiabatic T and composition at constant p
 * Temperature [K]   = 300
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
 
-  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{7.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{7.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
 * List of species considered = ListSpecies('Soot formation Extended')
 * URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/HP
 
@@ -111,6 +111,111 @@ Validation_HP_CEA_1.m
 
 <p align="left">
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_1_molar.svg" width="1000">
+</p>
+
+## Validation HP 2
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Adiabatic T and composition at constant p
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/HP
+
+To repeat the results, run:
+```matlab
+Validation_HP_CEA_2.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_2_molar.svg" width="1000">
+</p>
+
+## Validation HP 3
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Adiabatic T and composition at constant p
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}\text{H}_4 + \frac{2}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/HP
+
+To repeat the results, run:
+```matlab
+Validation_HP_CEA_3.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_3_molar.svg" width="1000">
+</p>
+
+## Validation HP 4
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Adiabatic T and composition at constant p
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}\text{O}_2" title="\text{C}\text{H}_4 + \frac{2}{\phi}\text{O}_2" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/HP
+
+To repeat the results, run:
+```matlab
+Validation_HP_CEA_4.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_4_molar.svg" width="1000">
+</p>
+
+## Validation DET 1
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Chapman-Jouget Detonation
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/HP
+
+To repeat the results, run:
+```matlab
+Validation_DET_CEA_1.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_1_molar.svg" width="1000">
+</p>
+
+## Validation DET 2
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Chapman-Jouget Detonation
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/DET
+
+To repeat the results, run:
+```matlab
+Validation_DET_CEA_2.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_2_molar.svg" width="1000">
 </p>
 
 ## Validation DET 3
