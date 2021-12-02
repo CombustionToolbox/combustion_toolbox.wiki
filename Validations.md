@@ -24,8 +24,6 @@ Validation_TP_CEA_1.m
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_TP_CEA_1_molar.svg" width="1000">
 </p>
 
-**Figure 1:** *Validation with TEA for a equilibrium composition at defined temperature and pressure. The computational time was of 5.35 seconds using a Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz for a set of 12 species considered and a total of 500 case studies.*
-
 ## Validation HP 1
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
@@ -46,8 +44,6 @@ Validation_HP_CEA_1.m
 <p align="left">
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_1_molar.svg" width="1000">
 </p>
-
-**Figure 1:** *Validation with TEA for a equilibrium composition at defined temperature and pressure. The computational time was of 5.35 seconds using a Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz for a set of 12 species considered and a total of 500 case studies.*
 
 ## Validation TEA 1
 
@@ -71,5 +67,3 @@ Validation_TP_TEA.m
 <p align="left">
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/Validation_TP_TEA_1_molar.svg" width="1000">
 </p>
-
-**Figure 1:** *Validation with TEA for a equilibrium composition at defined temperature and pressure. The computational time was of 5.35 seconds using a Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz for a set of 12 species considered and a total of 500 case studies.*
