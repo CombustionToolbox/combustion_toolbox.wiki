@@ -3,7 +3,7 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
 <sup>1</sup> The Shock & Detonation Toolbox uses the Cantera software package.
 
 ***
-**_For the sake of clarity, we only show a reduced set of species in the validation of the mole fractions._**
+**_For the sake of simplicity, we only show a reduced set of species in the validation of the mole fractions._**
 
 ## Validation TP 1
 
