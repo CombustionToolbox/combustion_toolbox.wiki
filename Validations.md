@@ -3,6 +3,51 @@ A set of the results obtained using Combustion Toolbox, [CEA-NASA](https://cearu
 <sup>1</sup> The Shock & Detonation Toolbox uses the Cantera software package.
 
 ***
+## Validation TP 1
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Equilibrium composition at defined T and p
+* Temperature [K]   = 2500;
+* Pressure    [bar] = 1;
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}\text{H}_4 + \frac{2}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/TP
+
+To repeat the results, run:
+```matlab
+Validation_TP_CEA_1.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/Validation_TP_CEA_1_molar.svg" width="1200">
+</p>
+
+**Figure 1:** *Validation with TEA for a equilibrium composition at defined temperature and pressure. The computational time was of 5.35 seconds using a Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz for a set of 12 species considered and a total of 500 case studies.*
+
+## Validation HP 1
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Equilibrium composition at defined T and p
+* Temperature [K]   = 2500;
+* Pressure    [bar] = 1;
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{7.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{7.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+* List of species considered = ListSpecies('Soot formation Extended')
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/TP
+
+To repeat the results, run:
+```matlab
+Validation_TP_CEA_1.m
+```
+
+<p align="left">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/TEA/Validation_TP_TEA/Validation_TP_TEA.svg" width="1200">
+</p>
+
+**Figure 1:** *Validation with TEA for a equilibrium composition at defined temperature and pressure. The computational time was of 5.35 seconds using a Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz for a set of 12 species considered and a total of 500 case studies.*
 
 ## Validation TEA 1
 
@@ -24,7 +69,7 @@ Validation_TP_TEA.m
 ```
 
 <p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/TEA/Validation_TP_TEA/Validation_TP_TEA.svg" width="1200">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/Validation_TP_TEA.svg" width="1200">
 </p>
 
 **Figure 1:** *Validation with TEA for a equilibrium composition at defined temperature and pressure. The computational time was of 5.35 seconds using a Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz for a set of 12 species considered and a total of 500 case studies.*
