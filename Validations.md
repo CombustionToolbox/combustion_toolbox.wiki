@@ -121,7 +121,7 @@ Validation_HP_CEA_1.m
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
 
-  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}\text{O}_2" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}\text{O}_2" />
 * List of species considered = ListSpecies('Soot formation Extended')
 * URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/HP
 
@@ -205,7 +205,7 @@ Validation_DET_CEA_1.m
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
 
-  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}(\text{O}_2&space;&plus;&space;3.76\text{N}_2)" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}(\text{O}_2 + 3.76\text{N}_2)" />
+  <img src="https://latex.codecogs.com/svg.image?\text{C}_2\text{H}_2\text{acetylene}&space;&plus;&space;\frac{2.5}{\phi}\text{O}_2" title="\text{C}_2\text{H}_2\text{acetylene} + \frac{2.5}{\phi}\text{O}_2" />
 * List of species considered = ListSpecies('Soot formation Extended')
 * URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/DET
 
