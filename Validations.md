@@ -23,7 +23,7 @@ To run all the validations contrasted with CEA at once at the prompt type:
 
 To repeat the results, run:
 ```matlab
->> Validation_TP_CEA_1.m
+>> run_validation_TP_CEA_1.m
 ```
 
 <p align="left">
@@ -44,7 +44,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_TP_CEA_2.m
+>> run_validation_TP_CEA_2.m
 ```
 
 <p align="left">
@@ -65,7 +65,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_TP_CEA_3.m
+>> run_validation_TP_CEA_3.m
 ```
 
 <p align="left">
@@ -86,7 +86,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_TP_CEA_4.m
+>> run_validation_TP_CEA_4.m
 ```
 
 <p align="left">
@@ -107,7 +107,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_HP_CEA_1.m
+>> run_validation_HP_CEA_1.m
 ```
 
 <p align="left">
@@ -128,7 +128,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_HP_CEA_2.m
+>> run_validation_HP_CEA_2.m
 ```
 
 <p align="left">
@@ -149,7 +149,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_HP_CEA_3.m
+>> run_validation_HP_CEA_3.m
 ```
 
 <p align="left">
@@ -170,7 +170,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_HP_CEA_4.m
+>> run_validation_HP_CEA_4.m
 ```
 
 <p align="left">
@@ -191,7 +191,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_DET_CEA_1.m
+>> run_validation_DET_CEA_1.m
 ```
 
 <p align="left">
@@ -212,7 +212,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_DET_CEA_2.m
+>> run_validation_DET_CEA_2.m
 ```
 
 <p align="left">
@@ -233,7 +233,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_DET_CEA_3.m
+>> run_validation_DET_CEA_3.m
 ```
 
 <p align="left">
@@ -254,7 +254,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_DET_CEA_4.m
+>> run_validation_DET_CEA_4.m
 ```
 
 <p align="left">
@@ -277,7 +277,7 @@ To repeat the results, run:
 
 To repeat the results, run:
 ```matlab
->> Validation_TP_TEA.m
+>> run_validation_TP_TEA.m
 ```
 
 <p align="left">
