@@ -30,5 +30,6 @@ Here you will hopefully find all the information you need to understand how to s
   - Ideal jump conditions for a given adiabatic index and pre-shock Mach number
 * All the routines and computations are encapsulated in a more comprehensive and `user-friendly GUI`, which will be released in November 2021.
 * The code `is in it’s transition to Python`.
-* Save the results in a spreadsheet (requires Excel)
+* Export results in a spreadsheet
+* Export results as a .mat format
 * `Display predefined plots` (e.g., molar fraction vs equilence ratio)
