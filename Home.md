@@ -28,7 +28,7 @@ Here you will hopefully find all the information you need to understand how to s
   - Chapman-Jouguet detonations and overdriven detonations
   - Hugoniot curves
   - Ideal jump conditions for a given adiabatic index and pre-shock Mach number
-* All the routines and computations are encapsulated in a more comprehensive and `user-friendly GUI`, which will be released in November 2021.
+* All the routines and computations are encapsulated in a more comprehensive and `user-friendly GUI`.
 * The code `is in it’s transition to Python`.
 * Export results in a spreadsheet
 * Export results as a .mat format
