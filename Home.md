@@ -28,7 +28,7 @@ Here you will hopefully find all the information you need to understand how to s
   - Chapman-Jouguet detonations and overdriven detonations
   - Hugoniot curves
   - Ideal jump conditions for a given adiabatic index and pre-shock Mach number
-* `Propellant rocket performance assuming:`
+* `Rocket propellant performance assuming:`
   - Infinite-Area-Chamber model (IAC)
   - Finite-Area-Chamber model (FAC) - under development -
 * All the routines and computations are encapsulated in a more comprehensive and `user-friendly GUI`.
