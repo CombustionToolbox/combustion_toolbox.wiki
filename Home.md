@@ -36,8 +36,12 @@ Features
   - Equilibrium or frozen composition
   - Incident or reflected shocks
   - Chapman-Jouguet detonations and overdriven detonations
+  - Reflected detonations
   - Hugoniot curves
-Ideal jump conditions for a given adiabatic index and pre-shock Mach number
+  - Oblique shocks/detonations
+  - Shock polar solutions considering dissociation, ionization, and recombinantion in multi-species mixtures.
+  - Chapman-Jouguet detonations and overdriven detonations
+  - Hugoniot curves Ideal jump conditions for a given adiabatic index and pre-shock Mach number
 * `Rocket propellant performance assuming:`
   - Infinite-Area-Chamber model (IAC)
   - Finite-Area-Chamber model (FAC) - under development -
