@@ -291,6 +291,28 @@ To repeat the results, run:
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_3.svg" width="600">
 </p>
 
+## Validation SHOCK POLAR
+
+* Contrasted with: Caltech's SD Toolbox and CANTERA
+* Problem type: Shock Polar
+* Temperature [K]   = 300
+* Pressure    [bar] = 1.01325
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?3.7619&space;\text{N}_2&space;&plus;&space;\text{O}_2"/>
+* List of species considered = Frozen
+* URL Folder Results SDToolbox: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/SDToolbox/Data
+
+To repeat the results, run:
+```matlab
+>> run_validation_SHOCK_POLAR_SDToolbox_1.m
+```
+
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_POLAR_SDToolbox_1_properties_1.svg" width="600">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_POLAR_SDToolbox_1_properties_2.svg" width="600">
+</p>
+
 ## Validation TEA 1
 * Contrasted with: Thermochemical Equilibrium Abundances of chemical species software
 * Problem type: Equilibrium composition at defined T and p
