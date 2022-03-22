@@ -26,8 +26,9 @@ To repeat the results, run:
 >> run_validation_TP_CEA_1.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_TP_CEA_1_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_1_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_1_properties.svg" width="600">
 </p>
 
 ## Validation TP 2
@@ -47,8 +48,9 @@ To repeat the results, run:
 >> run_validation_TP_CEA_2.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_TP_CEA_2_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_2_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_2_properties.svg" width="600">
 </p>
 
 ## Validation TP 3
@@ -68,8 +70,9 @@ To repeat the results, run:
 >> run_validation_TP_CEA_3.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_TP_CEA_3_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_3_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_3_properties.svg" width="600">
 </p>
 
 ## Validation TP 4
@@ -89,8 +92,9 @@ To repeat the results, run:
 >> run_validation_TP_CEA_4.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_TP_CEA_4_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_4_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_CEA_4_properties.svg" width="600">
 </p>
 
 ## Validation HP 1
@@ -110,8 +114,9 @@ To repeat the results, run:
 >> run_validation_HP_CEA_1.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_1_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_1_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_1_properties.svg" width="600">
 </p>
 
 ## Validation HP 2
@@ -131,8 +136,9 @@ To repeat the results, run:
 >> run_validation_HP_CEA_2.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_2_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_2_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_2_properties.svg" width="600">
 </p>
 
 ## Validation HP 3
@@ -152,8 +158,9 @@ To repeat the results, run:
 >> run_validation_HP_CEA_3.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_3_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_3_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_3_properties.svg" width="600">
 </p>
 
 ## Validation HP 4
@@ -173,8 +180,9 @@ To repeat the results, run:
 >> run_validation_HP_CEA_4.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_HP_CEA_4_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_4_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_HP_CEA_4_properties.svg" width="600">
 </p>
 
 ## Validation DET 1
@@ -194,8 +202,8 @@ To repeat the results, run:
 >> run_validation_DET_CEA_1.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_1_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_DET_CEA_1_molar.svg" width="1000">
 </p>
 
 ## Validation DET 2
@@ -215,8 +223,8 @@ To repeat the results, run:
 >> run_validation_DET_CEA_2.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_2_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_DET_CEA_2_molar.svg" width="1000">
 </p>
 
 ## Validation DET 3
@@ -236,8 +244,8 @@ To repeat the results, run:
 >> run_validation_DET_CEA_3.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_3_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_DET_CEA_3_molar.svg" width="1000">
 </p>
 
 ## Validation DET 4
@@ -257,8 +265,30 @@ To repeat the results, run:
 >> run_validation_DET_CEA_4.m
 ```
 
-<p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/validation_DET_CEA_4_molar.svg" width="1000">
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_DET_CEA_4_molar.svg" width="1000">
+</p>
+
+## Validation SHOCK IONIZATION
+
+* Contrasted with: NASA's Chemical Equilibrium with Applications software
+* Problem type: Shock incident
+* Temperature [K]   = 300
+* Pressure    [bar] = 1
+* Initial mixture [moles]:
+
+  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}\text{O}_2,&space;\text{with&space;a&space;equivalence&space;ratio&space;}&space;\phi&space;\in&space;[0.5,&space;4]&space;" title="\text{C}\text{H}_4 + \frac{2}{\phi}\text{O}_2,&space;\text{with&space;a&space;equivalence&space;ratio&space;}&space;\phi&space;\in&space;[0.5,&space;4]&space;" />
+* List of species considered = {'eminus', 'Ar', 'Arplus', 'C', 'Cplus', 'Cminus', 'CN', 'CNplus', 'CNminus', 'CNN', 'CO', 'COplus', 'CO2', 'CO2plus', 'C2', 'C2plus', 'C2minus', 'CCN', 'CNC', 'OCCN', 'C2N2', 'C2O', 'C3', 'N', 'Nplus', 'Nminus', 'NCO', 'NO', 'NOplus', 'NO2', 'NO2minus', 'NO3', 'NO3minus', 'N2', 'N2plus', 'N2minus', 'N2O', 'NCN', 'N2Oplus', 'N2O3', 'N3', 'O', 'Oplus', 'Ominus', 'O2', 'O2plus', 'O2minus', 'O3'}
+* URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/Shocks
+
+To repeat the results, run:
+```matlab
+>> run_validation_SHOCK_IONIZATION_CEA_1.m
+```
+
+<p align="center">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_2.svg" width="600">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_3.svg" width="600">
 </p>
 
 ## Validation TEA 1
@@ -281,5 +311,5 @@ To repeat the results, run:
 ```
 
 <p align="left">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/Validation_TP_TEA_1_molar.svg" width="1000">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_TP_TEA_1_molar.svg" width="1000">
 </p>
