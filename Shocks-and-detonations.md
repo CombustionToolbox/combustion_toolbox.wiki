@@ -1,0 +1,2 @@
+Shocks and detonations routines
+***
