@@ -287,8 +287,8 @@ To repeat the results, run:
 ```
 
 <p align="center">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_2.svg" width="600">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_3.svg" width="600">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_2.svg" width="500">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_3.svg" width="500">
 </p>
 
 ## Validation SHOCK POLAR
@@ -309,8 +309,8 @@ To repeat the results, run:
 ```
 
 <p align="center">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_POLAR_SDToolbox_1_properties_1.svg" width="500">
-    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_POLAR_SDToolbox_1_properties_2.svg" width="500">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_POLAR_SDToolbox_1_properties_1.svg" width="450">
+    <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_POLAR_SDToolbox_1_properties_2.svg" width="450">
 </p>
 
 ## Validation TEA 1
