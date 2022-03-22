@@ -269,7 +269,7 @@ To repeat the results, run:
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_DET_CEA_4_molar.svg" width="1000">
 </p>
 
-## Validation SHOCK IONIZATION
+## Validation SHOCK IONIZATION 1
 
 * Contrasted with: NASA's Chemical Equilibrium with Applications software
 * Problem type: Shock incident
@@ -291,7 +291,7 @@ To repeat the results, run:
     <img src="https://github.com/AlbertoCuadra/combustion_toolbox/blob/master/Validations/Figures/run_validation_SHOCK_IONIZATION_CEA_1_properties_3.svg" width="600">
 </p>
 
-## Validation SHOCK POLAR
+## Validation SHOCK POLAR 1
 
 * Contrasted with: Caltech's SD Toolbox and CANTERA
 * Problem type: Shock Polar
