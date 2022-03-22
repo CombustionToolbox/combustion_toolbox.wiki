@@ -277,7 +277,7 @@ To repeat the results, run:
 * Pressure    [bar] = 1
 * Initial mixture [moles]:
 
-  <img src="https://latex.codecogs.com/svg.image?\text{C}\text{H}_4&space;&plus;&space;\frac{2}{\phi}\text{O}_2,&space;\text{with&space;a&space;equivalence&space;ratio&space;}&space;\phi&space;\in&space;[0.5,&space;4]&space;" title="\text{C}\text{H}_4 + \frac{2}{\phi}\text{O}_2,&space;\text{with&space;a&space;equivalence&space;ratio&space;}&space;\phi&space;\in&space;[0.5,&space;4]&space;" />
+  <img src="https://latex.codecogs.com/svg.image?3.7276&space;\text{N}_2&space;&plus;&space;\text{O}_2&space;&plus;&space;0.0447&space;\text{Ar}&space;&plus;&space;0.0015&space;\text{CO}_2"/>
 * List of species considered = {'eminus', 'Ar', 'Arplus', 'C', 'Cplus', 'Cminus', 'CN', 'CNplus', 'CNminus', 'CNN', 'CO', 'COplus', 'CO2', 'CO2plus', 'C2', 'C2plus', 'C2minus', 'CCN', 'CNC', 'OCCN', 'C2N2', 'C2O', 'C3', 'N', 'Nplus', 'Nminus', 'NCO', 'NO', 'NOplus', 'NO2', 'NO2minus', 'NO3', 'NO3minus', 'N2', 'N2plus', 'N2minus', 'N2O', 'NCN', 'N2Oplus', 'N2O3', 'N3', 'O', 'Oplus', 'Ominus', 'O2', 'O2plus', 'O2minus', 'O3'}
 * URL Folder Results CEA: https://github.com/AlbertoCuadra/combustion_toolbox/tree/master/Validations/CEA/Data/Shocks
 
