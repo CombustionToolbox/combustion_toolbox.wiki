@@ -59,7 +59,7 @@ Get the mass specific enthalpy [kJ/kg].
 ***
 ### **enthalpy_mole(mix)**
 
-Get the mole specific enthalpy [kJ/kg].
+Get the mole specific enthalpy [kJ/kmol].
 * **Input:** (mix)
   * instance of struct mixture. 
 * **Output:** [val]
